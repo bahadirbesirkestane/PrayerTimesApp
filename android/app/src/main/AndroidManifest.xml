@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- İzin eklemeden önce docs/KARARLAR.md ADR-014. İzin listesi derlemede denetlenir (app/build.gradle.kts). -->
+
+    <!-- Bildirim göstermek (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Dakikasında tetik: kullanıcı "Alarmlar ve hatırlatıcılar" ayarından verir (ADR-008) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- Telefon yeniden başlayınca bir sonraki bildirimi yeniden kurmak -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Yedekleme yok (ADR-032). Android 12+ bazı telefonlarda allowBackup=false iken de aktarım yapar; onu yedek_yok kapatır. -->
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/yedek_yok"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/Tema">
+
+        <!-- Dışa açık tek bileşen -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".UyariAlici"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <!-- Yalnızca sistemin gönderdiği yayınlar; sistem dışa kapalı alıcıya da ulaşır -->
+        <receiver
+            android:name=".SistemAlici"
+            android:directBootAware="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Widget'lar: sistem dışa kapalı alıcıya da ulaşır -->
+        <receiver
+            android:name=".KucukWidget"
+            android:exported="false"
+            android:label="@string/widget_kucuk_ad">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_kucuk" />
+        </receiver>
+        <receiver
+            android:name=".SeritWidget"
+            android:exported="false"
+            android:label="@string/widget_serit_ad">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_serit" />
+        </receiver>
+        <receiver
+            android:name=".OrtaWidget"
+            android:exported="false"
+            android:label="@string/widget_orta_ad">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_orta" />
+        </receiver>
+        <receiver
+            android:name=".WidgetAlici"
+            android:exported="false" />
+
+        <!-- Kütüphaneden gelen, geliştirme araçları için dışa açık alıcı; uygulamanın ihtiyacı yok -->
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            tools:ignore="MissingClass"
+            tools:node="remove" />
+    </application>
+</manifest>

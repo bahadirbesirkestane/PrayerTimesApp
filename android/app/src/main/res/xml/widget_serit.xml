@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- updatePeriodMillis 0: sistem düzenli uyandırmaz; yenilemeyi Widgetlar kurar -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_serit_aciklama"
+    android:initialLayout="@layout/widget_bos_serit"
+    android:minHeight="40dp"
+    android:minWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:minResizeWidth="110dp"
+    android:previewImage="@drawable/widget_onizleme_serit"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellHeight="1"
+    android:targetCellWidth="2"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

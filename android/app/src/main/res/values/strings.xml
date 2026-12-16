@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vakit Çıkmadan</string>
+
+    <!-- Vakitler -->
+    <string name="imsak">İmsak</string>
+    <string name="gunes">Güneş</string>
+    <string name="ogle">Öğle</string>
+    <string name="ikindi">İkindi</string>
+    <string name="aksam">Akşam</string>
+    <string name="yatsi">Yatsı</string>
+    <string name="sabah">Sabah</string>
+    <string name="kerahat_sabah">Güneş doğarken</string>
+    <string name="kerahat_istiva">Güneş tepedeyken</string>
+    <string name="kerahat_ikindi">Güneş batarken</string>
+
+    <!-- Bildirimler (telefonun bildirim panelinde) -->
+    <string name="kanal_ad">Namaz vakti uyarıları</string>
+    <string name="kanal_kerahat_ad">Kerahat uyarıları</string>
+    <string name="kanal_kerahat_aciklama">Kerahat vakti başlarken, biterken veya öncesinde haber verir</string>
+    <string name="kanal_aciklama">Vakit girmeden ve çıkmadan önceki hatırlatmalar</string>
+    <string name="b_vakte_kaldi">%1$s vaktine %2$d dk kaldı</string>
+    <string name="b_vakit_girdi">%1$s vakti girdi</string>
+    <string name="b_cikmaya_kaldi">%1$s vaktinin çıkmasına %2$d dk kaldı</string>
+    <string name="b_kerahate_kaldi">Kerahat vaktine %1$d dk kaldı</string>
+    <string name="b_kerahat_basladi">Kerahat vakti başladı</string>
+    <string name="b_kerahat_bitti">Kerahat vakti bitti</string>
+    <string name="b_giris_govde">%1$s: %2$s · %3$s</string>
+    <string name="b_cikis_govde">Vaktin çıkışı (%1$s): %2$s · %3$s</string>
+    <string name="b_yatsi_sonu_govde">Vaktin çıkışı: %1$s · %2$s</string>
+    <string name="b_kerahat_govde">%1$s: %2$s–%3$s · %4$s</string>
+
+    <!-- Ortak -->
+    <string name="geri">Geri</string>
+    <string name="tamam">Tamam</string>
+    <string name="vazgec">Vazgeç</string>
+    <string name="dakika">%1$d dk</string>
+
+    <!-- Ana ekran -->
+    <string name="vaktine">%1$s vaktine</string>
+    <string name="sa">sa</string>
+    <string name="dk">dk</string>
+    <string name="kalan_okunus">%1$s vaktine %2$d saat %3$d dakika kaldı</string>
+    <string name="kalan_okunus_dk">%1$s vaktine %2$d dakika kaldı</string>
+    <string name="yarin">Yarın</string>
+    <string name="kerahat_etiketi">Kerahat vakti, bitiş %1$s</string>
+    <string name="konum_degistir">Konumu değiştir</string>
+    <string name="uyari_kapali">Bildirimler kapalı</string>
+    <string name="uyari_gecikebilir">Bildirimler gecikebilir</string>
+    <string name="uyari_ac">Aç</string>
+    <string name="uyari_duzelt">Düzelt</string>
+
+    <!-- İlk açılış -->
+    <string name="ilk_konum_baslik">Nerede yaşıyorsunuz?</string>
+    <string name="ilk_konum_aciklama">Vakitler seçtiğiniz ilçeye göre hesaplanır. Telefonunuzun konumu kullanılmaz.</string>
+    <string name="ilk_izin_baslik">Vakitleri haber verelim</string>
+    <string name="ilk_izin_aciklama">Her vakit girmeden 10 dakika ve çıkmadan 30 dakika önce bildirim gelir. Dilediğiniz zaman değiştirebilirsiniz.</string>
+    <string name="izin_bildirim">Bildirimlere izin verin</string>
+    <string name="izin_bildirim_aciklama">Vakitleri haber verebilmemiz için gerekli.</string>
+    <string name="izin_bildirim_dugme">İzin ver</string>
+    <string name="izin_zaman">Tam zamanında gelsin</string>
+    <string name="izin_zaman_aciklama">Açılan ekranda alarm ve hatırlatıcı iznini açın. Kapalı kalırsa bildirimler gecikebilir.</string>
+    <string name="izin_zaman_dugme">Ayarı aç</string>
+    <string name="izin_verildi">İzin verildi</string>
+    <string name="izin_simdi_degil">Şimdi değil</string>
+    <string name="izin_bitti">Başla</string>
+
+    <!-- Konum -->
+    <string name="konum">Konum</string>
+    <string name="konum_ekle">Başka bir yer ekleyin</string>
+    <string name="konum_ara">İl veya ilçe ara</string>
+    <string name="konum_bulunamadi">Bu adla bir il veya ilçe bulunamadı.</string>
+    <string name="konum_sil">%1$s konumunu sil</string>
+    <string name="ilce_secin">%1$s: ilçe seçin</string>
+    <string name="aramayi_temizle">Aramayı temizle</string>
+
+    <!-- Bildirimler ekranı -->
+    <string name="bildirimler">Bildirimler</string>
+    <string name="ozet_once">%1$d dk önce</string>
+    <string name="ozet_girince">vakit girince</string>
+    <string name="ozet_cikmadan">çıkmadan %1$d dk önce</string>
+    <string name="ozet_kapali">kapalı</string>
+    <string name="kural_girmeden">Girmeden önce</string>
+    <string name="kural_girince">Vakit girince</string>
+    <string name="kural_cikmadan">Çıkmadan önce</string>
+    <string name="ses_baslik">Bildirim sesi</string>
+    <string name="ses_aciklama">Açılan ekranda Ses’e dokunup telefonunuzdaki seslerden birini seçin.</string>
+    <string name="ses_vakit">Namaz vakitleri</string>
+    <string name="ses_kerahat">Kerahat vakitleri</string>
+    <string name="ses_varsayilan">Telefonun varsayılan sesi</string>
+    <string name="ses_yok">Sessiz</string>
+    <string name="ses_ozel">Seçtiğiniz ses</string>
+    <string name="ses_kapali">Bildirimler kapalı</string>
+    <string name="kerahat_vakitleri">Kerahat vakitleri</string>
+    <string name="kerahat_aciklama">Namaz kılmanın uygun görülmediği kısa süreler. O günün ikindi namazı güneş batarken de kılınabilir, ama bu vakte bırakmak mekruhtur.</string>
+    <string name="cikmadan_not">Vakit seçtiğiniz süreden kısaysa bu bildirim vakit girince gelir.</string>
+    <string name="kerahat_kaynak">Diyanet’e göre güneş doğduktan sonra ve batmadan önce 40–50 dakika, öğleden önce yaklaşık 10 dakikadır. Süreyi değiştirebilirsiniz.</string>
+    <string name="kerahat_kaynak_s">Süleymaniye Vakfı’na göre doğarken ve batarken güneş 5 dereceden alçak olduğu sürece, öğleden önce yaklaşık 4 dakikadır. Süreleri telefonunuz her gün hesaplar.</string>
+    <string name="yatsi_cikis">çıkış %1$s</string>
+    <string name="kerahat_bugun">Bugün %1$s–%2$s</string>
+    <string name="kerahat_onceden">Önceden haber ver</string>
+    <string name="kerahat_baslarken">Başlarken</string>
+    <string name="kerahat_bitince">Bitince</string>
+    <string name="kerahat_sure">Kerahat süresi</string>
+    <string name="dakika_sec">%1$s: %2$d dakika. Değiştir</string>
+    <string name="dakika_sinir">1 ile %1$d arasında bir sayı yazın</string>
+    <string name="dakika_birim">dakika</string>
+    <string name="acildi">Ayrıntılar açık</string>
+    <string name="kapandi">Ayrıntılar kapalı</string>
+
+    <!-- Widget -->
+    <string name="widget_kucuk_ad">Sıradaki vakit</string>
+    <string name="widget_kucuk_aciklama">Kalan süre, konum ve alt alta altı vakit</string>
+    <string name="widget_orta_ad">Günün vakitleri</string>
+    <string name="widget_orta_aciklama">Kalan süre, konum ve simgeleriyle altı vakit</string>
+    <string name="widget_serit_ad">Kalan süre</string>
+    <string name="widget_serit_aciklama">Kalan süre, vaktin saati ve konum</string>
+    <string name="widget_kalan_sure">%1$s vaktine kalan süre</string>
+    <!-- Saati biz yazarız; %%1$.2s sayacın "17:54" yazısının ilk iki harfidir (dakika), saniye böyle gizlenir -->
+    <string name="widget_sa_dk">%1$d sa %%1$.2s dk</string>
+    <string name="widget_konum_sec">Konum seçmek için dokunun</string>
+    <string name="widget_vakti">%1$s vakti</string>
+    <string name="widget_siradaki">%1$s %2$s, sıradaki vakit</string>
+
+    <!-- Ayarlar -->
+    <string name="ayarlar">Ayarlar</string>
+    <string name="ayar_bildirim_aciklama">Vakit ve kerahat bildirimleri</string>
+    <string name="hesap_baslik">Vakitler nasıl hesaplanır?</string>
+    <string name="yardim_baslik">Bildirimler gecikiyor mu?</string>
+    <string name="yardim_ozet">Telefonunuzun pil ayarlarına bakın</string>
+    <string name="hakkinda">Hakkında</string>
+    <string name="hakkinda_resmi">Bu uygulama resmî değildir ve hiçbir kuruma bağlı değildir. Ücretsizdir, reklam içermez.</string>
+    <string name="hakkinda_gizlilik">İnternete bağlanmaz, hakkınızda bilgi toplamaz. Seçtiğiniz konum ve ayarlar yalnızca vakitleri göstermek için kullanılır.</string>
+    <string name="surum">Sürüm %1$s</string>
+
+    <!-- Hesap ölçüsü seçimi -->
+    <string name="yontem_baslik">Hesaplama yöntemi</string>
+    <string name="yontem_diyanet">Diyanet ölçüsü</string>
+    <string name="yontem_suleymaniye">Süleymaniye Vakfı ölçüsü</string>
+    <string name="yontem_giris">Vakitler, kerahat süreleri ve bildirimler seçtiğiniz ölçüye göre değişir. Hangisini esas alacağınız sizin kararınızdır.</string>
+    <string name="yontem_diyanet_aciklama">İmsak 18°, yatsı 17°. Güneş, öğle, ikindi ve akşamda 4–7 dakika güvenlik payı vardır. Kerahat doğuşta ve batışta 45, öğleden önce 10 dakikadır; değiştirilebilir. Türkiye’de yaygın olan takvime yakındır.</string>
+    <string name="yontem_suleymaniye_aciklama">İmsak 9°, yatsı 9°. Güvenlik payı yoktur. Yatsı imsaktan önce biter. Kerahat, güneş 5 dereceden alçakken ve öğleden önce 4 dakikadır.</string>
+    <string name="yontem_oruc">Seçim sahur ve iftar saatini de değiştirir. Süleymaniye Vakfı ölçüsünde imsak yaklaşık 45–75 dakika daha geç, akşam 5–6 dakika daha erken girer. Oruç için güvendiğiniz kaynağa danışın.</string>
+    <string name="yontem_bugun">Bugün, %1$s</string>
+    <string name="yontem_sutun_diyanet">Diyanet</string>
+    <string name="yontem_sutun_suleymaniye">Süleymaniye</string>
+    <string name="yontem_yatsi_sonu">Diyanet ölçüsünde yatsı imsaka kadar sürer. Süleymaniye Vakfı’na göre yatsı, gökyüzü tamamen kararınca biter: bugün %1$s. “Çıkmadan önce” bildirimi de buna göre gelir.</string>
+    <string name="yontem_kaynak">Saatleri telefonunuz hesaplar; kurumların yayımladığından 1 dakika farklı olabilir. Uygulamanın bu kurumlarla bağı yoktur.</string>
+
+    <!-- Uygulamanın amacı -->
+    <string name="amac_baslik">Bu uygulamanın amacı</string>
+    <string name="amac_ozet">Ne için yapıldı, vakitler ne kadar kesin?</string>
+    <string name="amac_neden_baslik">Neden yapıldı?</string>
+    <string name="amac_neden">Bu uygulama bir namaz vakti hatırlatıcısıdır. Namaz alışkanlığı kazanmak veya bu alışkanlığı sürdürmek isteyenlere bir nebze destek olmak için yapıldı.</string>
+    <string name="amac_niyet">Amaç, saatin dakikasından çok namaza teşviktir. Asıl önemli olan niyet ve bilinçtir.</string>
+    <string name="amac_vakit_baslik">Vakitler ne kadar kesin?</string>
+    <string name="amac_vakit_1">Vakitleri telefonunuz, güneşin konumuna göre hesaplar. Başka kişi ve kurumlar, küçük veya büyük farklarla değişik saatler verebilir.</string>
+    <string name="amac_vakit_2">Farkın başlıca nedeni, ayet ve hadislerin farklı yorumlanması ve buna göre seçilen güneş açısıdır. En büyük fark imsak ve yatsıda görülür.</string>
+    <string name="amac_vakit_3">Hangi vakti esas alacağınız sizin kararınızdır. Emin olmadığınızda güvendiğiniz bir kaynağa danışın.</string>
+    <string name="amac_vakit_dugme">Hesaplama yöntemini gör</string>
+    <string name="amac_soz_baslik">Nasıl çalışır?</string>
+    <string name="amac_soz_1">Ücretsizdir, reklam göstermez.</string>
+    <string name="amac_soz_2">İnternete bağlanmaz.</string>
+    <string name="amac_soz_3">Bulunduğunuz yeri izlemez. Seçtiğiniz ilçe yalnızca vakitleri hesaplamak için kullanılır.</string>
+
+    <!-- Hesap açıklaması -->
+    <string name="hesap_giris">Vakitleri bir kurumdan hazır almıyoruz. Telefonunuz, seçtiğiniz ilçenin yerine ve güneşin o günkü konumuna göre kendisi hesaplıyor.</string>
+    <string name="hesap_adimlar_baslik">Nasıl hesaplıyoruz?</string>
+    <string name="hesap_adim_1">Seçtiğiniz ilçenin enlem ve boylamını alırız.</string>
+    <string name="hesap_adim_2">ABD Deniz Gözlemevi’nin (USNO) yayımladığı güneş konumu formülüyle güneşin o günkü yerini buluruz.</string>
+    <string name="hesap_adim_3">Her vakit güneşin belli bir yüksekliğine karşılık gelir. Güneşin oraya vardığı anı “saat açısı” formülüyle buluruz; bu an, vaktin saatidir.</string>
+    <string name="hesap_yontem_baslik">Hangi yöntemi kullanıyoruz?</string>
+    <string name="hesap_yontem">Diyanet’in kullandığı güneş açılarını esas alıyoruz. Başka kurumlar, özellikle imsak ve yatsı için farklı açılar kullanabilir; saatlerin değişmesi bundandır.</string>
+    <string name="hesap_yontem_s">Süleymaniye Vakfı’nın kullandığı güneş açılarını seçtiniz. Başka kurumlar, özellikle imsak ve yatsı için farklı açılar kullanabilir; saatlerin değişmesi bundandır.</string>
+    <string name="hesap_imsak">Güneş doğmadan önce, ufkun 18 derece altındayken</string>
+    <string name="hesap_imsak_s">Güneş doğmadan önce, ufkun 9 derece altındayken</string>
+    <string name="hesap_gunes">Güneş ufukta görününce</string>
+    <string name="hesap_ogle">Güneş en yüksek noktasını geçince</string>
+    <string name="hesap_ikindi">Bir cismin gölgesi, öğledekinden kendi boyu kadar uzun olunca</string>
+    <string name="hesap_aksam">Güneş batınca</string>
+    <string name="hesap_yatsi">Güneş battıktan sonra ufkun 17 derece altına inince</string>
+    <string name="hesap_yatsi_s">Güneş battıktan sonra ufkun 9 derece altına inince</string>
+    <string name="hesap_pay">Güneş vakti 7 dakika erkene alınır; öğleye 5, ikindiye 4, akşama 7 dakika eklenir. İmsak ve yatsıda pay yoktur.</string>
+    <string name="hesap_pay_s">Güvenlik payı eklenmez. Yatsı, güneş ufkun 18 derece altına inince biter.</string>
+    <string name="hesap_ayrinti_dugme">Formülleri ve ayrıntıları gör</string>
+    <string name="hesap_dogruluk_baslik">Ne kadar doğru?</string>
+    <string name="hesap_dogruluk">20 il ve ilçenin 2026 vakitlerini Diyanet’in yayımladıklarıyla karşılaştırdık. Yaklaşık %94’ü birebir aynı çıktı, kalanlarda fark 1 dakikaydı.</string>
+    <string name="hesap_dogruluk_s">8 il ve ilçenin 2026 vakitlerini Süleymaniye Takvimi’nin yayımladıklarıyla karşılaştırdık. Yaklaşık %98’i birebir aynı çıktı, kalanlarda fark 1 dakikaydı.</string>
+    <string name="hesap_not">Yine de bu vakitler resmî değildir. Uygulamanın Diyanet’le, Süleymaniye Vakfı’yla veya başka bir kurumla bağı yoktur.</string>
+
+    <!-- Hesabın ayrıntıları: örnekteki saatler PrayerCalcTest.hesapSayfasindakiOrnek ile denetlenir -->
+    <string name="ayrinti_baslik">Hesabın ayrıntıları</string>
+    <string name="ayrinti_giris">Uygulamanın kullandığı formüllerin tamamı aşağıdadır. Açılar derece cinsindendir.</string>
+    <string name="ayrinti_gunes_baslik">1. Güneşin yeri</string>
+    <string name="ayrinti_gunes">d, 1 Ocak 2000 saat 12:00’den hesaplanan günün başına kadar geçen gün sayısıdır (evrensel saatle, UT). Güneşin yeri her gün için bir kez hesaplanır.</string>
+    <string name="ayrinti_gunes_formul">g = 357,529 + 0,98560028 × d\nq = 280,459 + 0,98564736 × d\nL = q + 1,915 × sin g + 0,020 × sin 2g\ne = 23,439 − 0,00000036 × d\nsin δ = sin e × sin L\ntan α = cos e × sin L ÷ cos L\nE = (q − α) ÷ 15</string>
+    <string name="ayrinti_gunes_not">δ, güneşin gök ekvatoruna göre açısıdır (deklinasyon). E, güneş saati ile kol saati arasındaki farktır (zaman denklemi, saat). α, L ile aynı çeyrekte alınır; E 12’den büyük çıkarsa 24 çıkarılır. Formüllerin kaynağı: ABD Deniz Gözlemevi (USNO), “Computing Approximate Solar Coordinates”.</string>
+    <string name="ayrinti_ogle_baslik">2. Güneşin en yüksek olduğu an</string>
+    <string name="ayrinti_ogle_formul">T = 12 + saat dilimi − boylam ÷ 15 − E</string>
+    <string name="ayrinti_ogle_not">Türkiye’de saat dilimi 3’tür.</string>
+    <string name="ayrinti_aci_baslik">3. Güneşin istenen yüksekliğe vardığı an</string>
+    <string name="ayrinti_aci_formul">cos H = (sin h − sin φ × sin δ) ÷ (cos φ × cos δ)\nimsak ve güneş = T − H ÷ 15\nikindi, akşam ve yatsı = T + H ÷ 15</string>
+    <string name="ayrinti_aci_not">φ ilçenin enlemi, h güneşin ufka göre yüksekliğidir. H’ye saat açısı denir; 15’e bölününce saate çevrilir.</string>
+    <string name="ayrinti_olcu_baslik">4. Her vaktin ölçüsü</string>
+    <string name="ayrinti_olcu_imsak">h = −18°, pay yok</string>
+    <string name="ayrinti_olcu_gunes">h = −0,833°, 7 dakika geri alınır</string>
+    <string name="ayrinti_olcu_ogle">T, 5 dakika eklenir</string>
+    <string name="ayrinti_olcu_ikindi">tan h = 1 ÷ (1 + tan |φ − δ|), 4 dakika eklenir</string>
+    <string name="ayrinti_olcu_aksam">h = −0,833°, 7 dakika eklenir</string>
+    <string name="ayrinti_olcu_yatsi">h = −17°, pay yok</string>
+    <string name="ayrinti_olcu_not">−0,833°, güneşin üst kenarının ufukta olduğu andır; havanın ışığı kırması da hesaba katılır. Dakika paylarını, sonuçları Diyanet’in yayımladığı vakitlerle karşılaştırarak belirledik. Sonuç en yakın dakikaya yuvarlanır.</string>
+    <string name="ayrinti_olcu_imsak_s">h = −9°</string>
+    <string name="ayrinti_olcu_gunes_s">h = −1°</string>
+    <string name="ayrinti_olcu_ogle_s">T</string>
+    <string name="ayrinti_olcu_ikindi_s">tan h = 1 ÷ (1 + tan |φ − δ|)</string>
+    <string name="ayrinti_olcu_aksam_s">h = −1°</string>
+    <string name="ayrinti_olcu_yatsi_s">h = −9°, bitişi h = −18°</string>
+    <string name="ayrinti_olcu_not_s">9° ve 18° vakfın açıklamasından alındı. Güneş ve akşamdaki −1°’yi, vakfın yayımladığı saatlerden biz çıkardık. Pay eklenmez; imsak, güneş ve yatsının bitişi bir önceki, diğerleri bir sonraki dakikaya yuvarlanır. Doğuş kerahati güneş 5° yükselince biter, batış kerahati 5°’ye inince başlar; bunlar da aynı formülle h = 5° alınarak bulunur. Öğleden önceki kerahat 4 dakikadır.</string>
+    <string name="ayrinti_ornek_baslik">Örnek: Ankara, 21 Mart 2026, Diyanet ölçüsüyle</string>
+    <string name="ayrinti_ornek_giris">Enlem 39,93°, boylam 32,86°, saat dilimi 3.</string>
+    <string name="ayrinti_ornek_formul">d = 9575,5\nδ = 0,154°\nE = −0,122 saat (−7,3 dakika)\nT = 12:55:53\nİmsak için H = 113,9°, yani 7 saat 35,6 dakika\nT − H ÷ 15 = 05:20</string>
+    <string name="ayrinti_ornek_sonuc">Aynı yolla: güneş 06:44, öğle 13:01, ikindi 16:26, akşam 19:08, yatsı 20:26.</string>
+    <string name="ayrinti_fark_baslik">Neden farklı saatler var?</string>
+    <string name="ayrinti_fark_1">İmsak ve yatsı, gökyüzünün aydınlanmasına ve kararmasına bağlıdır. Bunun hangi güneş açısına karşılık geldiği konusunda görüşler farklıdır. Türkiye’de 1 derecelik fark, mevsime göre 5–11 dakika eder.</string>
+    <string name="ayrinti_fark_diyanet_ad">Diyanet İşleri Başkanlığı</string>
+    <string name="ayrinti_fark_suleymaniye_ad">Süleymaniye Vakfı</string>
+    <string name="ayrinti_fark_diger_ad">Diğer takvimler</string>
+    <string name="ayrinti_fark_diyanet">İmsak 18°, yatsı 17°. Uygulama bu ölçüyle açılır.</string>
+    <string name="ayrinti_fark_suleymaniye">İmsak 9°, yatsı 9°. Buna göre Türkiye’de imsak yaklaşık 45–75 dakika daha geç, yatsı 40–65 dakika daha erken girer. Güvenlik payı olmadığı için güneş, öğle, ikindi ve akşam da 3–6 dakika değişir.</string>
+    <string name="ayrinti_fark_diger">Bazı takvimler imsak için 19° kullanır veya ek güvenlik payı bırakır; imsak daha erken olur.</string>
+    <string name="ayrinti_fark_not">Bu görüşlerden hangisinin doğru olduğu konusunda hüküm vermiyoruz. Bilgiler kurumların kendi açıklamalarından alındı (Aralık 2026).</string>
+    <string name="ayrinti_sinir_baslik">Hesabın sınırları</string>
+    <string name="ayrinti_sinir">Her ilçe için tek bir nokta esas alınır. Yerin yüksekliği ve ufku kapatan dağlar hesaba katılmaz. İlçenin uçlarında veya yüksek yerlerde gerçek an biraz değişebilir.</string>
+
+    <!-- Gecikme yardımı -->
+    <string name="yardim_giris">Bazı telefonlar pil tasarrufu için uygulamaları uyutur ve bildirimler geç gelir. Şunları deneyin:</string>
+    <string name="yardim_1_baslik">Alarm ve hatırlatıcı iznini açın</string>
+    <string name="yardim_1">Bildirimlerin tam dakikasında gelmesini sağlar.</string>
+    <string name="yardim_2_baslik">Pil kısıtlamasını kaldırın</string>
+    <string name="yardim_2">Uygulama bilgileri ekranında Pil bölümüne girin ve kısıtlamayı kaldırın.</string>
+    <string name="yardim_2_dugme">Uygulama bilgilerini aç</string>
+    <string name="yardim_3_baslik">Samsung telefonlarda</string>
+    <string name="yardim_3">Ayarlar, Pil, Arka plan kullanım sınırları bölümünde bu uygulamanın uyuyan uygulamalar listesinde olmadığından emin olun.</string>
+    <string name="yardim_pil">Uygulama arka planda sürekli çalışmaz, yalnızca bildirim zamanında kısa süre uyanır. Kısıtlamayı kaldırmak pil tüketimini belirgin biçimde artırmaz.</string>
+</resources>

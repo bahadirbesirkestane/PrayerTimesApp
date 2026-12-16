@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manzara.kt'deki çizimin widget hâli; renkler açık ve koyu temada kendiliğinden değişir -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="340dp"
+    android:height="160dp"
+    android:viewportWidth="340"
+    android:viewportHeight="160">
+    <group>
+        <clip-path android:pathData="M24 0H316a24 24 0 0 1 24 24V136a24 24 0 0 1 -24 24H24a24 24 0 0 1 -24 -24V24a24 24 0 0 1 24 -24z" />
+        <group android:scaleX="0.8718" android:scaleY="1.220" android:translateY="38">
+            <path android:fillColor="@color/w_tepe1" android:pathData="M0 20C50 -8 90 -4 140 16S240 32 290 14 360 -4 390 6V100H0z" />
+            <path android:fillColor="@color/w_tepe2" android:pathData="M0 42C60 20 110 32 170 44S300 36 390 28V100H0z" />
+            <path android:fillColor="@color/w_tepe3" android:pathData="M0 60C80 46 150 64 220 62S340 50 390 54V100H0z" />
+        </group>
+    </group>
+</vector>

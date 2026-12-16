@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_gok_orta" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:weightSum="100">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="7" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="28"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/widget_gunes" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_tepe_orta" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="36"
+            android:paddingHorizontal="10dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingEnd="33dp"
+                android:paddingBottom="3dp">
+
+                <TextView
+                    android:id="@+id/baslik"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="56"
+                    android:autoSizeMaxTextSize="17sp"
+                    android:autoSizeMinTextSize="10sp"
+                    android:autoSizeStepGranularity="0.5sp"
+                    android:autoSizeTextType="uniform"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center_vertical|start"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="@color/w_gokyazi"
+                    android:textSize="17sp" />
+
+                <TextView
+                    android:id="@+id/konum"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="44"
+                    android:autoSizeMaxTextSize="13sp"
+                    android:autoSizeMinTextSize="6sp"
+                    android:autoSizeStepGranularity="0.5sp"
+                    android:autoSizeTextType="uniform"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center_vertical|start"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="@color/w_gokyazi"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <Chronometer
+            android:id="@+id/sayac"
+            android:importantForAccessibility="no"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:autoSizeMaxTextSize="28sp"
+            android:autoSizeMinTextSize="14sp"
+            android:autoSizeTextType="uniform"
+            android:gravity="center_vertical|end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="@color/w_gokyazi"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:paddingStart="34dp"
+            android:textSize="28sp" />
+
+            <TextView
+            android:id="@+id/buyuk_saat"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:autoSizeMaxTextSize="28sp"
+            android:autoSizeMinTextSize="14sp"
+            android:autoSizeTextType="uniform"
+            android:gravity="center_vertical|end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="@color/w_gokyazi"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:paddingStart="34dp"
+            android:textSize="28sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/vakitler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="64"
+            android:background="@drawable/widget_kart"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:padding="5dp" />
+    </LinearLayout>
+</FrameLayout>

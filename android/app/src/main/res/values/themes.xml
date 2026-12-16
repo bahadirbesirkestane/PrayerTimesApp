@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uygulama açılırken görünen boş ekran, arayüzün zemin rengiyle aynı (Tema.kt) -->
+    <style name="Tema" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/zemin</item>
+    </style>
+    <color name="zemin">#FFF1F6FD</color>
+</resources>

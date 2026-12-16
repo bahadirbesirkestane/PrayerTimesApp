@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bildirim ikonu: hilal + yıldız (tek renk) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12.5,2.5A9.5,9.5 0,1 0,21.5 15.2A7.5,7.5 0,1 1,12.5 2.5Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M17.5,6L18.2,8L20.3,8L18.6,9.3L19.2,11.3L17.5,10.1L15.8,11.3L16.4,9.3L14.7,8L16.8,8Z" />
+</vector>

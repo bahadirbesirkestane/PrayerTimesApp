@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget renkleri; Tema.kt ve Manzara.kt ile aynı tutulur -->
+    <color name="w_gok1">#0E1533</color>
+    <color name="w_gok2">#37346B</color>
+    <color name="w_gok3">#A8607A</color>
+    <color name="w_gok4">#E39A62</color>
+    <color name="w_gunes">#FFE0A8</color>
+    <color name="w_tepe1">#3C3A68</color>
+    <color name="w_tepe2">#262B52</color>
+    <color name="w_tepe3">#161D38</color>
+    <color name="w_gokyazi">#FFFFFF</color>
+    <color name="w_kart">#1A2338</color>
+    <color name="w_yazi">#F2F4FC</color>
+    <color name="w_soluk">#A9B3CF</color>
+    <color name="w_secili">#453D85</color>
+    <color name="w_seciliyazi">#FFFFFF</color>
+</resources>

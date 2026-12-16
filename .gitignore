@@ -1,0 +1,20 @@
+# Derleme
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+__pycache__/
+
+# SIRLAR: imza anahtarı asla git'e girmez
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# Emülatör ekran görüntüleri (mağaza görselleri magaza/ altında tutulur)
+ekran/
+.claude/settings.local.json
