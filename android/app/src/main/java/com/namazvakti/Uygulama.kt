@@ -15,7 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 
-enum class Ekran { ANA, KONUM, BILDIRIMLER, AYARLAR, AMAC, YONTEM, HESAP, HESAP_AYRINTI, YARDIM }
+enum class Ekran { ANA, KONUM, BILDIRIMLER, AYARLAR, AMAC, YONTEM, HESAP, HESAP_AYRINTI, YARDIM, GIZLILIK }
 
 /** Ekranlar arası geçiş. Alt menü yok; ana ekrandan açılan her ekran geri düğmesiyle kapanır. */
 @Composable
@@ -51,6 +51,7 @@ fun Uygulama(donusSayaci: Int) {
                         Ekran.HESAP -> HesapEkrani(konum.yontem, git, geri)
                         Ekran.HESAP_AYRINTI -> HesapAyrintiEkrani(konum.yontem, geri)
                         Ekran.YARDIM -> YardimEkrani(izinler, geri)
+                        Ekran.GIZLILIK -> GizlilikEkrani(geri)
                     }
                 }
             }

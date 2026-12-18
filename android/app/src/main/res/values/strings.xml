@@ -133,6 +133,31 @@
     <string name="hakkinda_gizlilik">İnternete bağlanmaz, hakkınızda bilgi toplamaz. Seçtiğiniz konum ve ayarlar yalnızca vakitleri göstermek için kullanılır.</string>
     <string name="surum">Sürüm %1$s</string>
 
+    <!-- Gizlilik politikası: uygulama içi metin. Web sayfası (docs/gizlilik/) ve magaza/gizlilik-politikasi.md
+         tools/gizlilik_sayfasi.py ile bundan üretilir; GizlilikTest aynı olduklarını denetler. -->
+    <string name="gizlilik_baslik">Gizlilik politikası</string>
+    <string name="gizlilik_ozet">Hiçbir veri toplanmaz</string>
+    <string name="gizlilik_tarih">Yürürlük tarihi: 18 Aralık 2026</string>
+    <string name="gizlilik_giris">Bu gizlilik politikası, Apisan tarafından geliştirilen Vakit Çıkmadan adlı Android uygulaması içindir. Kısaca: Vakit Çıkmadan kişisel veri toplamaz, kimseyle veri paylaşmaz ve internete bağlanmaz.</string>
+    <string name="gizlilik_b1">Telefonunuzda saklananlar</string>
+    <string name="gizlilik_m1">Uygulama çalışabilmek için yalnızca şunları telefonunuzda saklar: listeden seçtiğiniz il ve ilçeler; hesaplama yöntemi, bildirim ve kerahat ayarlarınız; son işlenen bildirimin zamanı. Bu bilgiler bize veya başkasına gönderilmez, bulut yedeğine ve başka bir telefona aktarıma dahil edilmez.</string>
+    <string name="gizlilik_b2">Konum</string>
+    <string name="gizlilik_m2">Uygulama telefonunuzun konumunu kullanmaz ve konum izni istemez. Vakitler, listeden seçtiğiniz ilçenin uygulamada kayıtlı koordinatlarıyla telefonunuzda hesaplanır.</string>
+    <string name="gizlilik_b3">İzinler</string>
+    <string name="gizlilik_m3">Bildirim izni vakitleri haber vermek içindir. Alarm ve hatırlatıcı izni bildirimin dakikasında gelmesi içindir; isteğe bağlıdır, kapalıysa bildirimler gecikebilir. Açılışta çalışma izni, telefon yeniden başladığında sıradaki bildirimi kurmak içindir.</string>
+    <string name="gizlilik_b4">Reklam ve üçüncü taraflar</string>
+    <string name="gizlilik_m4">Uygulamada reklam, analiz veya izleme aracı yoktur ve hesap açılmaz. Uygulamayı indirdiğiniz mağazanın işlediği veriler için o mağazanın gizlilik politikası geçerlidir.</string>
+    <string name="gizlilik_b5">Güvenlik</string>
+    <string name="gizlilik_m5">Ayarlarınız Android’in bu uygulamaya ayırdığı alanda durur; diğer uygulamalar bu alana erişemez. Telefon yeniden başladığında kilit açılmadan da bildirim gelebilsin diye ayarlar, kilit açılmadan önce yalnızca bu uygulamanın okuyabildiği bölümde tutulur.</string>
+    <string name="gizlilik_b6">Saklama ve silme</string>
+    <string name="gizlilik_m6">Bilgiler, uygulama telefonunuzda kaldığı sürece saklanır. Uygulamayı kaldırdığınızda veya Android ayarlarından verilerini temizlediğinizde silinir. Bizde hiçbir veriniz bulunmadığından ayrıca silme isteği göndermeniz gerekmez.</string>
+    <string name="gizlilik_b7">Çocuklar</string>
+    <string name="gizlilik_m7">Uygulama, çocuklar dahil hiç kimseden veri toplamaz.</string>
+    <string name="gizlilik_b8">Değişiklikler</string>
+    <string name="gizlilik_m8">Bu politika değişirse yeni metin, yeni yürürlük tarihiyle uygulamanın güncel sürümünde ve politika sayfasında yayımlanır.</string>
+    <string name="gizlilik_b9">İletişim</string>
+    <string name="gizlilik_m9">Sorularınız için: appdeveloper54100@gmail.com</string>
+
     <!-- Hesap ölçüsü seçimi -->
     <string name="yontem_baslik">Hesaplama yöntemi</string>
     <string name="yontem_diyanet">Diyanet ölçüsü</string>

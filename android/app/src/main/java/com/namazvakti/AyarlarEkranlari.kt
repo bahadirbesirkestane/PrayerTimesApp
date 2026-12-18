@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -82,6 +83,8 @@ fun AyarlarEkrani(konum: Konum, git: (Ekran) -> Unit, geri: () -> Unit) = Sayfa(
         AyarSatiri(R.drawable.ic_ogle, R.string.hesap_baslik) { git(Ekran.HESAP) }
         Cizgi()
         AyarSatiri(R.drawable.ic_soru, R.string.yardim_baslik, stringResource(R.string.yardim_ozet)) { git(Ekran.YARDIM) }
+        Cizgi()
+        AyarSatiri(R.drawable.ic_kilit, R.string.gizlilik_baslik, stringResource(R.string.gizlilik_ozet)) { git(Ekran.GIZLILIK) }
     }
     Kart {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 18.dp), Arrangement.spacedBy(10.dp)) {
@@ -114,6 +117,26 @@ fun AmacEkrani(git: (Ekran) -> Unit, geri: () -> Unit) = Sayfa(16.dp, { SayfaBas
         AnaDugme(R.string.amac_vakit_dugme, Modifier.padding(top = 4.dp)) { git(Ekran.HESAP) }
     }
     MetinKarti(R.string.amac_soz_baslik, R.string.amac_soz_1, R.string.amac_soz_2, R.string.amac_soz_3)
+    Spacer(Modifier.height(8.dp))
+}
+
+/** Bölüm başlıkları ve metinleri, sırasıyla. Web sayfası da bu sırayla üretilir (tools/gizlilik_sayfasi.py). */
+val GIZLILIK_BOLUMLERI = listOf(
+    R.string.gizlilik_b1 to R.string.gizlilik_m1, R.string.gizlilik_b2 to R.string.gizlilik_m2, R.string.gizlilik_b3 to R.string.gizlilik_m3,
+    R.string.gizlilik_b4 to R.string.gizlilik_m4, R.string.gizlilik_b5 to R.string.gizlilik_m5, R.string.gizlilik_b6 to R.string.gizlilik_m6,
+    R.string.gizlilik_b7 to R.string.gizlilik_m7, R.string.gizlilik_b8 to R.string.gizlilik_m8, R.string.gizlilik_b9 to R.string.gizlilik_m9,
+)
+
+/** Play, gizlilik politikasının uygulamanın içinde de bulunmasını ister; internet olmadığı için metnin kendisi gösterilir. */
+@Composable
+fun GizlilikEkrani(geri: () -> Unit) = Sayfa(16.dp, { SayfaBasligi(R.string.gizlilik_baslik, geri) }) {
+    SelectionContainer {
+        Column(Modifier.fillMaxWidth(), Arrangement.spacedBy(16.dp)) {
+            Govde(stringResource(R.string.gizlilik_tarih), boy = 14)
+            Govde(stringResource(R.string.gizlilik_giris), renk = renk.yazi, boy = 16)
+            GIZLILIK_BOLUMLERI.forEach { (b, m) -> MetinKarti(b, m) }
+        }
+    }
     Spacer(Modifier.height(8.dp))
 }
 
